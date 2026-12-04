@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <!--Form Submit Section-->
+    <h1>Student Registration Form</h1>
+    <form action="">
+        <label for="name">Full Name:</label><br>
+        <input type="text" name="name" for="name" placeholder="Enter your name">
+        <br>
+        <br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" name="email" for="email" placeholder="Enter your email">
+        <br>
+        <br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" name="password" for="password">
+        <br>
+        <br>
+
+        <label for="gender">Gender:</label><br>
+        <label><input type="radio" name="gender" for="gender" id="male" value="Male">Male</label>
+        <label><input type="radio" name="gender" for="gender" id="female" value="Female">Female</label>
+        <br>
+        <br>
+
+        <label for="skills">Skills:</label><br>
+        <label><input type="checkbox" name="skills" for="skills" id="html" value="HTML">HTML</label>
+        <label><input type="checkbox" name="skills" for="skills" id="css" value="CSS">CSS</label>
+        <label><input type="checkbox" name="skills" for="skills" id="javascript" value="JavaScript">JavaScript</label>
+        <br>
+        <br>
+
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" name="dob" for="dob">
+        <br>
+        <br>
+
+        <button type="submit">Register</button>
+        <hr>
+    </form>
+
+    <!--Data View using Html Table-->
+    <h2>Submitted Students (Dummy Data)</h2>
+    <table border  cellpadding="8">
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Gender</th>
+            <th>Skills</th>
+            <th>DOB</th>
+        </tr>
+        <tr>
+            <td>Alice</td>
+            <td>alice@example.com</td>
+            <td>Female</td>
+            <td>HTML,CSS</td>
+            <td>2002-05-10</td>
+        </tr>
+        <tr>
+            <td>Bob</td>
+            <td>bob@example.com</td>
+            <td>Male</td>
+            <td>JavaScript</td>
+            <td>2001-11-22</td>
+        </tr>
+    </table>
+</body>
+</html>
