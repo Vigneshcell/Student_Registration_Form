@@ -34,6 +34,7 @@ A simple static Student Registration Form built using HTML to collect student de
 
 ## Technologies Used
 - HTML5
+- CSS3
 
 ## Connect with Me
 **LinkedIn:** [Vignesh Seethraman](https://www.linkedin.com/in/vignesh-seetharaman12)
