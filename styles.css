@@ -18,6 +18,10 @@ input[type="date"] {
     margin-bottom: 10px;
     outline: none;
 }
+
+input:hover{
+    border: 2px solid rgb(120, 207, 248);
+}
 input:focus{
     border: 2px solid rgb(125, 125, 252);
 }
